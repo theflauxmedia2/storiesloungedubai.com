@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { SITE } from '../config/seo'
 import { reserveTableWhatsAppUrl } from '../utils/whatsapp'
+import { blogPosts } from '../data/blog'
 
 const navLinks = [
   { to: '/', label: 'Home' },
@@ -10,6 +11,8 @@ const navLinks = [
   { href: SITE.digitalMenu, label: 'Menu', external: true },
   { to: '/gallery', label: 'Gallery' },
   { to: '/events', label: 'Events' },
+  // An empty blog is not worth a nav slot: the link appears with the first post.
+  ...(blogPosts.length ? [{ to: '/blog/', label: 'Blog' }] : []),
   { to: '/contact', label: 'Contact' },
 ]
 

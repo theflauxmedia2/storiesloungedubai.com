@@ -113,6 +113,15 @@ export const PAGES = {
       'Stories Lounge Dubai reservations, rooftop restaurant booking Dubai, rooftop bar reservation Dubai, Stories Lounge Meena Bazaar, rooftop restaurant Al Fahidi, late night restaurants in Bur Dubai',
     ogImage: '/og/contact.jpg',
   },
+  blog: {
+    path: '/blog/',
+    title: 'Blog: Rooftop Dining in Al Fahidi',
+    description:
+      'Stories from our rooftop restaurant in Al Fahidi, Bur Dubai: food, drinks, music nights and Dubai Creek views at Stories Lounge Dubai.',
+    keywords:
+      'Stories Lounge Dubai blog, rooftop restaurant Bur Dubai, rooftop dining Al Fahidi, Dubai Creek view restaurant, things to do in Bur Dubai',
+    ogImage: '/og/home.jpg',
+  },
 }
 
 export const FAQ_ITEMS = [

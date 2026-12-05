@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/prerender.mjs",
     "generate:og": "node scripts/generate-og-images.mjs",
     "generate:images": "node scripts/generate-images.mjs",
     "compress:images": "node scripts/compress-images.mjs",

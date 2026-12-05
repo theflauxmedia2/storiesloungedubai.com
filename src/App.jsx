@@ -13,6 +13,8 @@ import MenuRedirect from './pages/MenuRedirect'
 import Events from './pages/Events'
 import Contact from './pages/Contact'
 import GalleryPage from './pages/GalleryPage'
+import Blog from './pages/Blog'
+import BlogPost from './pages/BlogPost'
 
 function AppRoutes() {
   const location = useLocation()
@@ -61,6 +63,22 @@ function AppRoutes() {
             element={
               <PageTransition>
                 <Contact />
+              </PageTransition>
+            }
+          />
+          <Route
+            path="/blog"
+            element={
+              <PageTransition>
+                <Blog />
+              </PageTransition>
+            }
+          />
+          <Route
+            path="/blog/:slug"
+            element={
+              <PageTransition>
+                <BlogPost />
               </PageTransition>
             }
           />
