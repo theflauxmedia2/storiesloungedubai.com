@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { FeaturedImage } from '../components/MediaImage'
 import { formatDate, getBlogPost, postPath } from '../data/blog'
+import { reserveTableWhatsAppUrl } from '../utils/whatsapp'
 
 const sectionVariants = {
   hidden: { opacity: 0, y: 48 },
@@ -46,7 +47,7 @@ const PostView = ({ post }) => {
           <span className="section-header__divider" aria-hidden="true" />
         </div>
         <div className="container blog-post__media">
-          <FeaturedImage item={{ src: post.image, alt: post.imageAlt }} aspectRatio="16/10" priority />
+          <FeaturedImage item={{ src: post.image, alt: post.imageAlt }} aspectRatio="3/2" priority />
         </div>
       </motion.section>
 
@@ -67,9 +68,19 @@ const PostView = ({ post }) => {
               )}
             </section>
           ))}
-          <Link to="/blog/" className="text-link">
-            <span aria-hidden="true">←</span> All stories
-          </Link>
+          <div className="blog-post__actions">
+            <a
+              href={reserveTableWhatsAppUrl}
+              className="btn btn--primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Reserve a Table
+            </a>
+            <Link to="/blog/" className="text-link">
+              <span aria-hidden="true">←</span> All stories
+            </Link>
+          </div>
         </div>
       </article>
     </main>

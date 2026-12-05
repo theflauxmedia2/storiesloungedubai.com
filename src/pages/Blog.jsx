@@ -4,6 +4,7 @@ import { usePageMeta } from '../hooks/usePageMeta'
 import { PAGES } from '../config/seo'
 import SectionHeader from '../components/SectionHeader'
 import { blogPosts, formatDate, postPath } from '../data/blog'
+import { reserveTableWhatsAppUrl } from '../utils/whatsapp'
 
 const sectionVariants = {
   hidden: { opacity: 0, y: 48 },
@@ -44,7 +45,18 @@ const Blog = () => {
         <div className="container">
           <SectionHeader label="Latest" title="From the Blog" as="h2" />
           {blogPosts.length === 0 ? (
-            <p className="blog-page__empty">New stories from our rooftop are on their way.</p>
+            <div className="blog-page__empty">
+              <p>New stories from our rooftop are on their way.</p>
+              {/* WHY: with no posts yet, give the visitor the one thing they can do here. */}
+              <a
+                href={reserveTableWhatsAppUrl}
+                className="btn btn--primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Reserve a Table
+              </a>
+            </div>
           ) : (
             <ul className="blog-list">
               {blogPosts.map((post) => (

@@ -2526,6 +2526,8 @@ a.contact-info__value:hover { color: var(--gold-light); }
   text-align: center;
 }
 
+.blog-page__empty .btn { margin-top: 2rem; }
+
 .blog-list {
   list-style: none;
   display: grid;
@@ -2546,7 +2548,7 @@ a.contact-info__value:hover { color: var(--gold-light); }
 
 .blog-card__media {
   margin: 0;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   background: var(--charcoal);
 }
@@ -2555,6 +2557,7 @@ a.contact-info__value:hover { color: var(--gold-light); }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 75%;
   transition: transform 0.8s var(--ease-luxury);
 }
 
@@ -2595,9 +2598,8 @@ a.contact-info__value:hover { color: var(--gold-light); }
 
 .blog-post__hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.75rem, 11vw, 7rem);
-  line-height: 1.05;
-  letter-spacing: 0.03em;
+  font-style: italic;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
   color: var(--gold);
 }
 
@@ -2611,7 +2613,13 @@ a.contact-info__value:hover { color: var(--gold-light); }
   margin-bottom: 1.5rem;
 }
 
-.blog-post__media { margin-top: clamp(2rem, 5vw, 3.5rem); }
+.blog-post__media {
+  max-width: 960px;
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+/* WHY 75%: a tall photo cropped to 3:2 keeps its lower middle (the table-top subject), not the empty top. */
+.blog-post__media .featured-image img { object-position: center 75%; }
 
 .blog-post__section { margin-bottom: clamp(2.5rem, 6vw, 3.5rem); }
 
@@ -2625,6 +2633,7 @@ a.contact-info__value:hover { color: var(--gold-light); }
   color: var(--silver);
   font-size: 1.05rem;
   line-height: 1.85;
+  max-width: 60ch; /* ~70 characters a line */
 }
 
 .blog-post__section p + p { margin-top: 1.1rem; }
@@ -2638,6 +2647,13 @@ a.contact-info__value:hover { color: var(--gold-light); }
 .blog-post__section li::marker { color: var(--gold); }
 
 .blog-post__body .text-link { margin-top: 0; }
+
+.blog-post__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+}
 
 @media (min-width: 700px) {
   .blog-list { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
