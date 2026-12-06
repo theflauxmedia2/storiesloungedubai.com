@@ -9,6 +9,7 @@ const navLinks = [
   { href: SITE.digitalMenu, label: 'Menu', external: true },
   { to: '/gallery', label: 'Gallery' },
   { to: '/events', label: 'Events' },
+  { to: '/blog', label: 'Blog' },
   { to: '/contact', label: 'Contact' },
 ]
 
