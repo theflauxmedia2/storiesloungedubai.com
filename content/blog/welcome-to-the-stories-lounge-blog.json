@@ -1,0 +1,27 @@
+{
+  "slug": "welcome-to-the-stories-lounge-blog",
+  "title": "Welcome to the Stories Lounge blog",
+  "heroTitle": "Welcome to our blog",
+  "description": "The Stories Lounge blog: news from our team, new dishes and drinks, events and tips for planning your next visit, all in one place.",
+  "datePublished": "2026-12-07",
+  "image": "/images/sheesha/DSC06158.webp",
+  "imageAlt": "A shisha with a gold hose and coloured smoke on a dark background",
+  "keywords": [
+    "stories lounge blog"
+  ],
+  "sections": [
+    {
+      "heading": "What you will find on the Stories Lounge blog",
+      "paragraphs": [
+        "Short reads on new dishes and drinks, upcoming events and what is happening at our venue.",
+        "Every post is based on details our team has confirmed."
+      ]
+    },
+    {
+      "heading": "Plan your visit",
+      "paragraphs": [
+        "For timings, menus and bookings, see the other pages of this website. New posts appear on this page as they are published."
+      ]
+    }
+  ]
+}
