@@ -13,6 +13,8 @@ Fields:
 - `keywords` — a list of phrases.
 - `sections` — each `{ "heading": "…", "paragraphs": ["…"], "list": ["…"] }`. `list` is optional; `paragraphs` may be
   empty when `list` has items, but a section needs one or the other.
+  A section may also have `"button": { "label": "Book a table", "url": "https://…" }` (https only), shown under its text.
+  Bare web addresses in the text become links.
 
 Text is plain text (no HTML, no placeholders); it is rendered as-is.
 

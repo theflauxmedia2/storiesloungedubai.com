@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Link, useParams } from 'react-router-dom'
 import { usePageMeta } from '../hooks/usePageMeta'
+import { BlogButton, Linked } from '../components/BlogBits'
 import { FeaturedImage } from '../components/MediaImage'
 import { formatDate, getBlogPost, postPath } from '../data/blog'
 import { reserveTableWhatsAppUrl } from '../utils/whatsapp'
@@ -57,15 +58,16 @@ const PostView = ({ post }) => {
             <section key={i} className="blog-post__section">
               <h2>{section.heading}</h2>
               {section.paragraphs.map((text, j) => (
-                <p key={j}>{text}</p>
+                <p key={j}><Linked text={text} /></p>
               ))}
               {section.list?.length > 0 && (
                 <ul>
                   {section.list.map((item, j) => (
-                    <li key={j}>{item}</li>
+                    <li key={j}><Linked text={item} /></li>
                   ))}
                 </ul>
               )}
+              <BlogButton button={section.button} />
             </section>
           ))}
           <div className="blog-post__actions">
