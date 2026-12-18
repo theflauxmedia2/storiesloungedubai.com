@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { Link, useParams } from 'react-router-dom'
 import { usePageMeta } from '../hooks/usePageMeta'
-import { BlogButton, Linked } from '../components/BlogBits'
+import { BlogButtons, Linked } from '../components/BlogBits'
 import { FeaturedImage } from '../components/MediaImage'
 import { formatDate, getBlogPost, postPath } from '../data/blog'
 import { reserveTableWhatsAppUrl } from '../utils/whatsapp'
@@ -67,7 +67,7 @@ const PostView = ({ post }) => {
                   ))}
                 </ul>
               )}
-              <BlogButton button={section.button} />
+              <BlogButtons buttons={section.buttons} />
             </section>
           ))}
           <div className="blog-post__actions">
